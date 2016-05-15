@@ -6,7 +6,7 @@ A curl like client based on OkHttp
 
 - Login (token generation) support and automatic authentication for
     - [Twitter](Twitter)
-    - Facebook
-    - Uber
-- Javascript scripting support
-- simple alias "./twitterapi /1.1/statuses/user_timeline.json"
+    - [Facebook](Facebook)
+    - [Uber](Uber)
+- [Javascript scripting support](Scripting)
+- [Aliases](Aliases) "./twitterapi /1.1/statuses/user_timeline.json"
