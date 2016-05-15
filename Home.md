@@ -5,7 +5,7 @@ A curl like client based on OkHttp
 ## Features
 
 - Login (token generation) support and automatic authentication for
-    - Twitter
+    - [Twitter](Twitter)
     - Facebook
     - Uber
 - Javascript scripting support
