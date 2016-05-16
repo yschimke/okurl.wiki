@@ -1,3 +1,4 @@
+```
 $ ./oksocial -h
 NAME
         oksocial - A curl for social apis.
@@ -94,3 +95,4 @@ OPTIONS
 
         <urls>
             Remote resource URLs
+```
