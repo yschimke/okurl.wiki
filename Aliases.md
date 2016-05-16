@@ -4,9 +4,9 @@
 
 OkSocial support defining short aliases, and comes with some by default
 
-./commands/fbgraph -> https://graph.facebook.com{0}
-./commands/twitterapi -> https://api.twitter.com{0}
-./commands/uberapi -> https://api.uber.com{0}
+- ./commands/fbgraph -> https://graph.facebook.com{0}
+- ./commands/twitterapi -> https://api.twitter.com{0}
+- ./commands/uberapi -> https://api.uber.com{0}
 
 ## Format
 
