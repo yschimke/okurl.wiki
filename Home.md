@@ -17,6 +17,8 @@ A curl like client based on [OkHttp](http://square.github.io/okhttp/)
 
 `$ brew install yschimke/tap/oksocial` (out of date currently)
 
+See [Running](Running) for command options
+
 # Development
 
 ```
