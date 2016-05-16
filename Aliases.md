@@ -20,15 +20,15 @@ The format for these files is generally
 
 ## Variables
 
-**client** (okhttp3.Client)
-**clientBuilder** (okhttp3.Client.Builder)
-**requestBuilder** (okhttp3.Request.Builder)
-**item** (String argument from command line)
+- **client** (okhttp3.Client)
+- **clientBuilder** (okhttp3.Client.Builder)
+- **requestBuilder** (okhttp3.Request.Builder)
+- **item** (String argument from command line)
 
-arguments (String[] in -m mode)
+- **arguments** (String[] in -m mode)
 
 ## Return Values
 
-**String** (URI)
-**okhttp3.Request**
-**iterable** of String/Request
+- **String** (URI)
+- **okhttp3.Request**
+- **iterable** of String/Request
