@@ -8,7 +8,7 @@ Currently only supports manual token authentication, so authenticating with the 
 
 Either use an existing granted token, or visit the [Developer Dashboard](https://developer.uber.com/dashboard) and select an app.
 
-insert image
+![Uber Server Token](uberservertoken.png)
 
 `$ ./oksocial --authorize uber --token xxxxxxxxxx_xxxxxxxxxxxxxxxxxxxxxxxxxxxxx`
 
