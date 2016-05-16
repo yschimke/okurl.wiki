@@ -18,7 +18,11 @@ $ ./okshell
 
 jjs> load("classpath:oksocial.js");
 jjs> var ab = query("https://api.twitter.com/1.1/statuses/home_timeline.json");
-jjs> ab.filter(function(tweet) { return tweet.user.screen_name == 'GuardianAus'; }).map(function(tweet) { return tweet.text; });
+jjs> ab.filter(function(tweet) { 
+  return tweet.user.screen_name == 'GuardianAus'; 
+}).map(function(tweet) { 
+  return tweet.text; 
+});
 My husband never pays me compliments – it upsets me a lot but he won’t change his ways https://t.co/Ec5qBoTcXb
 ```
 
