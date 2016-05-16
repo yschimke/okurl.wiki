@@ -1,6 +1,6 @@
 # OkHttp Social Client
 
-A curl like client based on OkHttp
+A curl like client based on [OkHttp](http://square.github.io/okhttp/)
 
 ## Features
 
@@ -20,12 +20,16 @@ A curl like client based on OkHttp
 # Development
 
 ```
+$ brew install jq
 $ git clone https://github.com/yschimke/oksocial
 $ cd https://github.com/yschimke/oksocial
-$ oksocial https://api.twitter.com/robots.txt
+$ ./oksocial --authorize twitter
+$ ./oksocial https://api.twitter.com/1.1/statuses/user_timeline.json
+$ ./twitterapi /1.1/statuses/user_timeline.json | jq .
 ```
 
 # Dependencies
 
 - [OkHttp](http://square.github.io/okhttp/)
 - [Ok2Curl](https://github.com/mrmike/Ok2Curl)
+- [OpenSC](https://github.com/OpenSC/OpenSC/wiki)
