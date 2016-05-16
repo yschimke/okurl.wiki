@@ -4,9 +4,9 @@ OkSocial builds on the javascript support (jjs) in Java 8 to support interactive
 
 ## Bindings
 
-As well as existing functionality https://wiki.openjdk.java.net/display/Nashorn/Nashorn+extensions
+As well as existing functionality https://wiki.openjdk.java.net/display/Nashorn/Nashorn+extensions, https://docs.oracle.com/javase/8/docs/technotes/guides/scripting/nashorn/shell.html
 
-Additions functions are exposed
+Additions bindings are exposed
 
 - **readParam** - performs standard param handling, currently '@path/filename.txt' is read and replaces the param.
 - **query** - query a webservice and parse JSON response
