@@ -1,0 +1,44 @@
+# Twitter
+
+## Limitations
+
+Currently only supports manual token authentication or PIN Authentication
+
+# Authentication (OkSocial App)
+
+This will launch a web browser and ask you to approve access for OkSocial, then give you a pin to enter.
+
+```
+$ ./oksocial --authorize twitter
+Authorising Twitter API
+Authorise by entering the PIN through a web browser
+Enter PIN: 
+```
+
+![Twitter PIN](images/twitterpin.png)
+
+## Authentication (other apps)
+
+`$ ./oksocial --authorize twitter --token screenname,consumerKey,consumerSecret,token,secret`
+
+## Aliases
+
+./commands/**twitterapi** -> https://api.twitter.com{0}
+
+## Queries
+
+```
+$ ./oksocial 'https://api.twitter.com/1.1/statuses/user_timeline.json?screen_name=realDonaldTrump' | jq .
+[
+  {
+    "created_at": "Sun May 15 21:26:39 +0000 2016",
+    "id": 731959001143988200,
+    "id_str": "731959001143988229",
+    "text": "Thank you Georgia! See you soon!\n#Trump2016 https://t.co/8yFd6qA4rD",
+```
+
+Images will be opened in Preview.app
+
+```
+$ ./oksocial https://pbs.twimg.com/media/Cihw0Z0XEAE58rf.jpg
+```
