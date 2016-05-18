@@ -8,6 +8,13 @@ Currently only supports public (non user) authentication or manual token authent
 
 Either use an existing granted token, or visit the [Developer Dashboard](https://www.lyft.com/developers/manage) and select an app.
 
+```
+$ ./oksocial --authorize lyft
+Authorising Lyft API
+Lyft Client Id: DrXXXXXXX-xxx
+Lyft Client Secret:
+```
+
 `$ ./oksocial --authorize lyft --token xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx`
 
 # Queries
