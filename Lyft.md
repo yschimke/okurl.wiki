@@ -62,6 +62,7 @@ Output - blank because of approval process
 
 ```
 $ ~/eta.sh
-Lyft Plus (+0%) cost 0
-Lyft (+0%) cost 0
+Lyft Plus (+0%) cost 855
+Lyft Line (+0%) cost 499
+Lyft (+0%) cost 655
 ```
