@@ -57,3 +57,11 @@ cost.cost_estimates.forEach(function(estimate) {
 	print(estimate.display_name + " (+" + estimate.primetime_percentage + ") cost " + estimate.estimated_cost_cents_min);
 });
 ```
+
+Output - blank because of approval process
+
+```
+$ ~/eta.sh
+Lyft Plus (+0%) cost 0
+Lyft (+0%) cost 0
+```
