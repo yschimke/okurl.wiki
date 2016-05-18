@@ -10,7 +10,7 @@ Additions bindings are exposed
 
 - **readParam(name)** - performs standard param handling, currently '@path/filename.txt' is read and replaces the param.
 - **query(url)** - query a webservice and parse JSON response
-- **location** - reads OSX Core Location.  This requires https://github.com/fulldecent/corelocationcli installed to /Applications
+- **location()** - reads OSX Core Location.  This requires https://github.com/fulldecent/corelocationcli installed to /Applications
 
 ## Interactive Script
 
