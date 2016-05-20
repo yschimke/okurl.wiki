@@ -1,6 +1,6 @@
 # OkHttp Social Client
 
-A curl like client based on [OkHttp](http://square.github.io/okhttp/)
+A curl like client based on [OkHttp](http://square.github.io/okhttp/) with tight integration for Mac OSX
 
 ## Features
 
@@ -22,7 +22,8 @@ $ oksocial --authorize twitter
 $ twitterapi /1.1/statuses/home_timeline.json
 ``` 
 
-Requires Java 8
+Requires Java 8 and Mac OSX
+
 See [Running](Running) for command options
 
 # Development
@@ -33,7 +34,6 @@ $ git clone https://github.com/yschimke/oksocial
 $ cd https://github.com/yschimke/oksocial
 $ ./oksocial --authorize twitter
 $ ./oksocial https://api.twitter.com/1.1/statuses/user_timeline.json
-$ ./twitterapi /1.1/statuses/user_timeline.json | jq .
 ```
 
 # Dependencies
