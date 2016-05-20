@@ -16,8 +16,13 @@ A curl like client based on [OkHttp](http://square.github.io/okhttp/)
 
 # Installation
 
-`$ brew install yschimke/tap/oksocial` (out of date currently)
+```
+$ brew install yschimke/tap/oksocial
+$ oksocial --authorize twitter
+$ twitterapi /1.1/statuses/home_timeline.json
+``` 
 
+Requires Java 8
 See [Running](Running) for command options
 
 # Development
