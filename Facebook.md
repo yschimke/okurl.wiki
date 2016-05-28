@@ -27,6 +27,25 @@ This should launch a web browser and after signing in and approving it should au
 # Queries
 
 ```
-$ ./oksocial https://graph.facebook.com/me
-{"name":"Bobby Bonson","id":"1234567890"}
+$ ./oksocial /me?fields=id,name,albums.limit(5),posts.limit(5) | jq .
+{
+  "id": "99999999999999",
+  "name": "Bobby Bonson",
+  "albums": {
+    "data": [
+      {
+        "created_time": "2015-12-25T00:02:11+0000",
+        "name": "Instagram Photos",
+        "id": "99999999999999"
+      },
+      {
+        "created_time": "2011-12-17T04:33:26+0000",
+        "name": "Mobile Uploads",
+        "id": "99999999999999"
+      },
+      {
+        "created_time": "2011-11-12T09:10:28+0000",
+        "name": "Timeline Photos",
+        "id": "99999999999999"
+      },
 ```
