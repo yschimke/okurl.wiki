@@ -27,7 +27,7 @@ This should launch a web browser and after signing in and approving it should au
 # Queries
 
 ```
-$ ./oksocial /me?fields=id,name,albums.limit(5),posts.limit(5) | jq .
+$ ./fbapi '/me?fields=id,name,albums.limit(5),posts.limit(5)' | jq .
 {
   "id": "99999999999999",
   "name": "Bobby Bonson",
