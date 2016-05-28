@@ -1,5 +1,9 @@
 # Twitter
 
+## Aliases
+
+**twitterapi** -> https://api.twitter.com{0}
+
 ## Limitations
 
 Currently only supports manual token authentication or PIN Authentication
@@ -20,10 +24,6 @@ Enter PIN:
 ## Authentication (other apps)
 
 `$ ./oksocial --authorize twitter --token screenname,consumerKey,consumerSecret,token,secret`
-
-## Aliases
-
-**twitterapi** -> https://api.twitter.com{0}
 
 ## Queries
 
