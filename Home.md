@@ -9,6 +9,7 @@ A curl like client based on [OkHttp](http://square.github.io/okhttp/) with tight
     - [Facebook](Facebook)
     - [Uber](Uber)
     - [Lyft](Lyft)
+    - [StackExchange](Stack Exchange)
 - [Javascript scripting support](Scripting)
 - [Aliases](Aliases) "./twitterapi /1.1/statuses/user_timeline.json"
 - HTTP/2 Support
