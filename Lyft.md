@@ -1,5 +1,9 @@
 # Lyft
 
+## Aliases
+
+**lyftapi** -> https://api.lyft.com{0}
+
 ## Limitations
 
 Currently only supports public (non user) authentication or manual token authentication.
