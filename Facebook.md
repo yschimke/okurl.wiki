@@ -1,5 +1,9 @@
 # Facebook 
 
+## Aliases
+
+**fbapi** -> https://graph.facebook.com{0}
+
 ## Limitations
 
 Currently only supports manual token authentication, or using developer credentials.
