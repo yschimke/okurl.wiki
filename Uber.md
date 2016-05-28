@@ -1,5 +1,9 @@
 # Uber
 
+## Aliases
+
+**uberapi** -> https://api.uber.com{0}
+
 ## Limitations
 
 Currently only supports manual token authentication, so authenticating with the server token will give limited access.
