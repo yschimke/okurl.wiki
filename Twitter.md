@@ -23,7 +23,7 @@ Enter PIN:
 
 ## Aliases
 
-./commands/**twitterapi** -> https://api.twitter.com{0}
+**twitterapi** -> https://api.twitter.com{0}
 
 ## Queries
 
