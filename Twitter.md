@@ -42,3 +42,15 @@ Images will be opened in Preview.app
 ```
 $ ./oksocial https://pbs.twimg.com/media/Cihw0Z0XEAE58rf.jpg
 ```
+
+Open images from your last 20 tweets
+
+```
+$ twitterapi '/1.1/statuses/user_timeline.json?count=20' | jq -r '.[].entities?.media[]?.media_url_https' | xargs oksocial
+https://pbs.twimg.com/media/CjnpCiMWUAAGAWv.jpg
+https://pbs.twimg.com/media/Cjo0LYBUgAA3lUT.jpg
+https://pbs.twimg.com/media/CjmaqoKVAAAq8le.jpg
+https://pbs.twimg.com/media/CjkYk01WgAEMJh4.jpg
+https://pbs.twimg.com/media/CjehKkmVEAQVSRG.jpg
+https://pbs.twimg.com/media/CjZ6mqOWkAIIFj0.jpg
+```
