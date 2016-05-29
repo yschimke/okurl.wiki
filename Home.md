@@ -15,6 +15,7 @@ A curl like client based on [OkHttp](http://square.github.io/okhttp/) with tight
 - [Aliases](Aliases) "./twitterapi /1.1/statuses/user_timeline.json"
 - HTTP/2 Support
 - Mac OSX Support (opens images automatically)
+- Sharing [Site Secrets](SiteSecrets) (Client Ids etc) 
 
 # Installation
 
