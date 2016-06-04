@@ -35,7 +35,7 @@ $ lyftapi '/v1/rides?start_time=2015-01-01T00:00:00&limit=50' | jq -r '.ride_his
 ```
 
 ```
-$ lyftapi '/v1/eta?lat=37.80&lng=-122.45' | jq .
+$ lyftapi '/v1/eta?lat=37.80&lng=-122.45'
 {
   "eta_estimates": [
     {
