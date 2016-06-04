@@ -1,5 +1,5 @@
 ```
-$ ./oksocial -h
+$ oksocial -h
 NAME
         oksocial - A curl for social apis.
 
