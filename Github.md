@@ -49,7 +49,7 @@ $ githubapi /
 ## Queries
 
 ```
- githubapi /repos/yschimke/oksocial/issues | jq .[].title
+$ githubapi /repos/yschimke/oksocial/issues | jq .[].title
 "call jq by default and add a raw mode"
 "check running on linux"
 ```
