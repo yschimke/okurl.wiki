@@ -4,10 +4,6 @@
 
 **lyftapi** -> https://api.lyft.com{0}
 
-## Limitations
-
-Currently only supports public (non user) authentication or manual token authentication.
-
 # Authentication
 
 Either use an existing granted token, or visit the [Developer Dashboard](https://www.lyft.com/developers/manage) and select an app.
