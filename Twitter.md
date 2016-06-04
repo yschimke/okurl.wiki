@@ -13,7 +13,7 @@ Currently only supports manual token authentication or PIN Authentication
 This will launch a web browser and ask you to approve access for OkSocial, then give you a pin to enter.
 
 ```
-$ ./oksocial --authorize twitter
+$ oksocial --authorize twitter
 Authorising Twitter API
 Authorise by entering the PIN through a web browser
 Enter PIN: 
@@ -23,12 +23,12 @@ Enter PIN:
 
 ## Authentication (other apps)
 
-`$ ./oksocial --authorize twitter --token screenname,consumerKey,consumerSecret,token,secret`
+`$ oksocial --authorize twitter --token screenname,consumerKey,consumerSecret,token,secret`
 
 ## Queries
 
 ```
-$ ./oksocial 'https://api.twitter.com/1.1/statuses/user_timeline.json?screen_name=realDonaldTrump' | jq .
+$ oksocial 'https://api.twitter.com/1.1/statuses/user_timeline.json?screen_name=realDonaldTrump' | jq .
 [
   {
     "created_at": "Sun May 15 21:26:39 +0000 2016",
