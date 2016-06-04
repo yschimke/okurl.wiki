@@ -2,11 +2,11 @@
 
 ## Existing 
 
-OkSocial support defining short aliases, and comes with some by default
+OkSocial support defining short aliases, and comes with some by default e.g.
 
-- ./commands/fbgraph -> https://graph.facebook.com{0}
-- ./commands/twitterapi -> https://api.twitter.com{0}
-- ./commands/uberapi -> https://api.uber.com{0}
+- fbgraph -> https://graph.facebook.com{0}
+- twitterapi -> https://api.twitter.com{0}
+- uberapi -> https://api.uber.com{0}
 
 ## Format
 
@@ -38,7 +38,7 @@ The format for these files is generally
 with -m, your alias script will receive all arguments and can do option parsing or use 3 arguments to build a single request
 
 ```
-#!/usr/bin/env ./okapi -m
+#!/usr/bin/env okapi -m
 
 "https://api.twitter.com/1.1/search/tweets.json?q=" + arguments[0] + "&count=" + arguments[1]
 ```
