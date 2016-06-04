@@ -14,12 +14,12 @@ Either use an existing granted token, or visit the [Developer Dashboard](https:/
 
 ![Uber Server Token](images/uberservertoken.png)
 
-`$ ./oksocial --authorize uber --token xxxxxxxxxx_xxxxxxxxxxxxxxxxxxxxxxxxxxxxx`
+`$ oksocial --authorize uber --token xxxxxxxxxx_xxxxxxxxxxxxxxxxxxxxxxxxxxxxx`
 
 # Queries
 
 ```
-$ ./commands/uberapi '/v1/products?latitude=37.8&longitude=-122.2' | jq .
+$ uberapi '/v1/products?latitude=37.8&longitude=-122.2' | jq .
 {
   "products": [
     {
