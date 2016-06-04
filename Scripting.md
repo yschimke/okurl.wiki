@@ -15,7 +15,7 @@ Additions bindings are exposed
 ## Interactive Script
 
 ```
-$ ./okshell
+$ okshell
 
 jjs> load("classpath:oksocial.js");
 jjs> var ab = query("https://api.twitter.com/1.1/statuses/home_timeline.json");
@@ -30,7 +30,7 @@ My husband never pays me compliments – it upsets me a lot but he won’t chang
 ## Shell Scripts 
 
 ```
-#!/usr/bin/env ./okshell
+#!/usr/bin/env okshell
 
 load("classpath:oksocial.js");
 var a = query('https://api.uber.com/v1/products?latitude=37.8232347&longitude=-122.237027')
