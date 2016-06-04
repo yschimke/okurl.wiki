@@ -40,7 +40,7 @@ $ oksocial 'https://api.twitter.com/1.1/statuses/user_timeline.json?screen_name=
 Images will be opened in Preview.app
 
 ```
-$ ./oksocial https://pbs.twimg.com/media/Cihw0Z0XEAE58rf.jpg
+$ oksocial https://pbs.twimg.com/media/Cihw0Z0XEAE58rf.jpg
 ```
 
 Open images from your last 20 tweets
