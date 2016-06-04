@@ -3,6 +3,7 @@
 ## Aliases
 
 **4sqapi** -> https://api.foursquare.com{0}
+
 **4sqsearch** term
 
 # Authentication
