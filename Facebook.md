@@ -15,7 +15,7 @@ Visit https://developers.facebook.com/apps/ and select the app you wish to use. 
 ![Facebook Developer App Secrets](images/facebooksecrets.png)
 
 ```
-$ ./oksocial --authorize facebook
+$ oksocial --authorize facebook
 Authorising Facebook API
 Facebook Client Id: 999999999999
 Facebook Client Secret: 
@@ -26,12 +26,12 @@ This should launch a web browser and after signing in and approving it should au
 
 # Authentication (manual)
 
-`$ ./oksocial --authorize facebook --token xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx`
+`$ oksocial --authorize facebook --token xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx`
 
 # Queries
 
 ```
-$ ./fbapi '/me?fields=id,name,albums.limit(5),posts.limit(5)' | jq .
+$ fbapi '/me?fields=id,name,albums.limit(5),posts.limit(5)' | jq .
 {
   "id": "99999999999999",
   "name": "Bobby Bonson",
