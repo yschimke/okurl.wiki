@@ -11,7 +11,7 @@ Currently only supports public (non-authenticated) requests.
 ## API List
 
 ```
-$ ./commands/githubapi /
+$ githubapi /
 {
   "current_user_url": "https://api.github.com/user",
   "current_user_authorizations_html_url": "https://github.com/settings/connections/applications{/client_id}",
@@ -49,7 +49,7 @@ $ ./commands/githubapi /
 ## Queries
 
 ```
- ./commands/githubapi /repos/yschimke/oksocial/issues | jq .[].title
+ githubapi /repos/yschimke/oksocial/issues | jq .[].title
 "call jq by default and add a raw mode"
 "check running on linux"
 ```
