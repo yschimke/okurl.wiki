@@ -26,7 +26,18 @@ $ oksocial --authorize twitter
 $ twitterapi /1.1/statuses/home_timeline.json
 ``` 
 
+Optional Dependencies
+
+```
+$ brew install corelocationcli
+$ brew install jq
+```
+
 Requires Java 8 and Mac OSX
+
+```
+$ brew cask install java
+```
 
 See [Running](Running) for command options
 
