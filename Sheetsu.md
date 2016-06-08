@@ -14,28 +14,19 @@ Currently only supports a single authenticated Sheetsu API.
 
 ## API List
 
+Access public APIs without Authentication
+
 ```
-$ sheetsuapi 8b82ef7ce3b8
+$ sheetsuapi 020b2c0f
 [
   {
-    "Name": "Jim",
-    "Age": "25",
-    "Comments": "deadbeat",
-    "older": "0"
+    "id": "1",
+    "name": "Peter",
+    "score": "43"
   },
   {
-    "Name": "Todd",
-    "Age": "32",
-    "Comments": "",
-    "older": "7"
-  },
-  {
-    "Name": "Yuri",
-    "Age": "102",
-    "Comments": "",
-    "older": ""
-  }
-]
+    "id": "2",
+...
 ```
 
 Authenticate to access a restricted API
