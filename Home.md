@@ -13,6 +13,7 @@ A curl like client based on [OkHttp](http://square.github.io/okhttp/) with tight
     - [Square](SquareUp)
     - [Github](Github)
     - [4sq](4sq)
+    - [Sheetsu](Sheetsu)
 - [Javascript scripting support](Scripting)
 - [Aliases](Aliases) "./twitterapi /1.1/statuses/user_timeline.json"
 - HTTP/2 Support
