@@ -1,6 +1,6 @@
 # Sheetsu
 
-Visit [Your APIs](https://sheetsu.com/your-apis), for authentication, find the details under "Show all cool options"
+Visit [Your APIs](https://sheetsu.com/your-apis) to get your sheet id. For authentication, find the details under "Show all cool options".  HTTP Verbs are selected with -X, and data submitted with "-d '{...}'"  
 
 https://sheetsu.com/docs/beta
 
