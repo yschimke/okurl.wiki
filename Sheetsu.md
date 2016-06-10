@@ -66,6 +66,19 @@ Yuri	102
 Yuri3	102 
 ```
 
+Download from one API and upload in bulk
+
+```
+$ tweetsearch schimke 100 | jq '{rows: [.statuses[] | {"Text": .text, "User": .user.name}] }' | sheetsuapi -d @- 8b82ef7ce3b8
+[
+  {
+    "Text": "MIDWINTER BY CHAD SCHIMKE https://t.co/J0ggTs0cBb",
+    "User": "Chad Schimke"
+  },
+  {
+    "Text": "Já ouviu ‘Satori LIVE- Día de Muertos, Oaxaca Mexico’ de satorimusica na #SoundCloud? #np https://t.co/nxWg71l5hg",
+```
+
 Full URL Path
 
 ```
