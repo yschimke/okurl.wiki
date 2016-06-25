@@ -8,11 +8,14 @@
   ![Twilio Console](images/twilio.png)
   Enter these `oksocial --authorize twilio`
 4. Visit https://www.twilio.com/console/phone-numbers/search to register a number to send SMS from.
-5. Send SMS
+5. Send SMS `twiliosend -- +15550010001 Hey from Twilio`
+6. Read SMS `twiliolist`
 
 ## Aliases
 
 **twilioapi** -> https://api.twilio.com/2010-04-01/Accounts/XXXXXXX{0}
+**twiliosend** +15550010001 Message to send -> POST https://api.twilio.com/2010-04-01/Accounts/XXXXXXX/Messages.json
+**twiliolist** -> https://api.twilio.com/2010-04-01/Accounts/XXXXXXX/Messages.json
 
 ## API List
 
@@ -43,7 +46,11 @@ $ twilioapi /2010-04-01/Accounts.json
 ...
 ```
 
-Send SMS
+Send SMS (simple)
+
+`twiliosend -- +15550010001 Hey from Twilio`
+
+Send SMS (full)
 
 ```
 $ twilioapi -d "To=%2B15550010000&Body=Hello&From=%2B15550020000" /Messages.json
@@ -73,7 +80,15 @@ $ twilioapi -d "To=%2B15550010000&Body=Hello&From=%2B15550020000" /Messages.json
 }
 ```
 
-See Incoming SMS
+See Incoming SMS (simple)
+
+```
+$ twiliolist
++15550010001	Hey
++15550010002	Test
+```
+
+See Incoming SMS (full)
 
 ```
 $ ./commands/twilioapi '/Messages.json?PageSize=100' | jq -r '.messages[] | select(.direction == "inbound") | [.from, .body] | @tsv'
