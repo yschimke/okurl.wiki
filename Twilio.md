@@ -68,6 +68,12 @@ $ ./commands/twilioapi -d "To=%2B15550010000&Body=Hello&From=%2B15550020000" /20
 }
 ```
 
+See Incoming SMS
+
+```
+$ ./commands/twilioapi '/2010-04-01/Accounts/AAAAAAAAAAA/Messages.json?To=+15550020000' | jq -r '.messages[] | [.from, .body, .date_sent] | @tsv'
++15550010000	Test	Sat, 25 Jun 2016 15:57:40 +0000
+```
 
 Full URL Path
 
