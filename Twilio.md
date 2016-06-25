@@ -2,7 +2,7 @@
 
 Visit [Twilio Console](https://www.twilio.com/console/sms/dashboard) to get your credentials.   
 
-![Twilio Console](twilio.png)
+![Twilio Console](images/twilio.png)
 
 https://www.twilio.com/docs/api/rest/account
 
