@@ -76,8 +76,8 @@ $ twilioapi -d "To=%2B15550010000&Body=Hello&From=%2B15550020000" /Messages.json
 See Incoming SMS
 
 ```
-$ twilioapi '/Messages.json?To=+15550020000' | jq -r '.messages[] | [.from, .body, .date_sent] | @tsv'
-+15550010000	Test	Sat, 25 Jun 2016 15:57:40 +0000
+$ ./commands/twilioapi '/Messages.json?PageSize=100' | jq -r '.messages[] | select(.direction == "inbound") | [.from, .body] | @tsv'
++18625962456	Test
 ```
 
 Full URL Path
