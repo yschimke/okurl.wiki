@@ -4,7 +4,7 @@ Visit [Twilio Console](https://www.twilio.com/console/sms/dashboard) to get your
 
 ![Twilio Console](images/twilio.png)
 
-Visit https://www.twilio.com/user/account/messaging/getting-started to register a number to send SMS from.
+Visit https://www.twilio.com/console/phone-numbers/search to register a number to send SMS from.
 
 ## Aliases
 
