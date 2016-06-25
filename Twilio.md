@@ -38,6 +38,36 @@ $ ./commands/twilioapi /Accounts.json
 ...
 ```
 
+Send SMS
+
+```
+$ ./commands/twilioapi -d "To=%2B15550010000&Body=Hello&From=%2B15550020000" /2010-04-01/Accounts/AAAAAAAAAAA/Messages.json
+{
+  "sid": "SSSSSSSSSSSSS",
+  "date_created": "Sat, 25 Jun 2016 15:09:34 +0000",
+  "date_updated": "Sat, 25 Jun 2016 15:09:34 +0000",
+  "date_sent": null,
+  "account_sid": "AAAAAAAAAAA",
+  "to": "+15550010000",
+  "from": "+B15550020000",
+  "messaging_service_sid": null,
+  "body": "Hello",
+  "status": "queued",
+  "num_segments": "1",
+  "num_media": "0",
+  "direction": "outbound-api",
+  "api_version": "2010-04-01",
+  "price": null,
+  "price_unit": "USD",
+  "error_code": null,
+  "error_message": null,
+  "uri": "/2010-04-01/Accounts/AAAAAAAAAAA/Messages/XXXXXXXXXXX.json",
+  "subresource_uris": {
+    "media": "/2010-04-01/Accounts/AAAAAAAAAAA/Messages/XXXXXXXXXX/Media.json"
+  }
+}
+```
+
 
 Full URL Path
 
