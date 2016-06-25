@@ -8,7 +8,7 @@ Visit https://www.twilio.com/user/account/messaging/getting-started to register 
 
 ## Aliases
 
-**twilioapi** -> https://api.twilio.com/2010-04-01/{0}
+**twilioapi** -> https://api.twilio.com/{0}
 
 ## API List
 
