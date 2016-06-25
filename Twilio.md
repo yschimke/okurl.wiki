@@ -8,7 +8,7 @@ Visit https://www.twilio.com/console/phone-numbers/search to register a number t
 
 ## Aliases
 
-**twilioapi** -> https://api.twilio.com{0}
+**twilioapi** -> https://api.twilio.com/2010-04-01/Accounts/XXXXXXX{0}
 
 ## API List
 
@@ -42,7 +42,7 @@ $ ./commands/twilioapi /2010-04-01/Accounts.json
 Send SMS
 
 ```
-$ ./commands/twilioapi -d "To=%2B15550010000&Body=Hello&From=%2B15550020000" /2010-04-01/Accounts/AAAAAAAAAAA/Messages.json
+$ ./commands/twilioapi -d "To=%2B15550010000&Body=Hello&From=%2B15550020000" /Messages.json
 {
   "sid": "SSSSSSSSSSSSS",
   "date_created": "Sat, 25 Jun 2016 15:09:34 +0000",
@@ -72,7 +72,7 @@ $ ./commands/twilioapi -d "To=%2B15550010000&Body=Hello&From=%2B15550020000" /20
 See Incoming SMS
 
 ```
-$ ./commands/twilioapi '/2010-04-01/Accounts/AAAAAAAAAAA/Messages.json?To=+15550020000' | jq -r '.messages[] | [.from, .body, .date_sent] | @tsv'
+$ ./commands/twilioapi '/Messages.json?To=+15550020000' | jq -r '.messages[] | [.from, .body, .date_sent] | @tsv'
 +15550010000	Test	Sat, 25 Jun 2016 15:57:40 +0000
 ```
 
