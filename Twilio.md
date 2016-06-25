@@ -13,8 +13,9 @@ Visit https://www.twilio.com/console/phone-numbers/search to register a number t
 ## API List
 
 https://www.twilio.com/docs/api/rest/account
+https://www.twilio.com/user/account/messaging/dev-tools/api-explorer/message-create
 
-Authenticate to access a restricted API
+Authenticate to access your account
 
 ```
 $ ./oksocial --authorize twilio
