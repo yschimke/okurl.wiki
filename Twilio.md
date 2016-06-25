@@ -1,10 +1,14 @@
 # Twilio
 
-Visit [Twilio Console](https://www.twilio.com/console/sms/dashboard) to get your credentials.   
+1. Register with Twilio here - https://www.twilio.com/try-twilio
+
+2. Visit [Twilio Console](https://www.twilio.com/console/sms/dashboard) to get your credentials.   
 
 ![Twilio Console](images/twilio.png)
 
-Visit https://www.twilio.com/console/phone-numbers/search to register a number to send SMS from.
+Enter these into oksocial `oksocial --authorize twilio`
+
+3. Visit https://www.twilio.com/console/phone-numbers/search to register a number to send SMS from.
 
 ## Aliases
 
@@ -18,7 +22,7 @@ https://www.twilio.com/user/account/messaging/dev-tools/api-explorer/message-cre
 Authenticate to access your account
 
 ```
-$ ./oksocial --authorize twilio
+$ oksocial --authorize twilio
 Twilio Account SID []: xxxxxxxxxxxxx
 Twilio Auth Token []:
 ```
@@ -26,7 +30,7 @@ Twilio Auth Token []:
 See Accounts
 
 ```
-$ ./commands/twilioapi /2010-04-01/Accounts.json
+$ twilioapi /2010-04-01/Accounts.json
 {
   "first_page_uri": "/2010-04-01/Accounts.json?Page=0&PageSize=50",
   "end": 0,
@@ -42,7 +46,7 @@ $ ./commands/twilioapi /2010-04-01/Accounts.json
 Send SMS
 
 ```
-$ ./commands/twilioapi -d "To=%2B15550010000&Body=Hello&From=%2B15550020000" /Messages.json
+$ twilioapi -d "To=%2B15550010000&Body=Hello&From=%2B15550020000" /Messages.json
 {
   "sid": "SSSSSSSSSSSSS",
   "date_created": "Sat, 25 Jun 2016 15:09:34 +0000",
@@ -72,7 +76,7 @@ $ ./commands/twilioapi -d "To=%2B15550010000&Body=Hello&From=%2B15550020000" /Me
 See Incoming SMS
 
 ```
-$ ./commands/twilioapi '/Messages.json?To=+15550020000' | jq -r '.messages[] | [.from, .body, .date_sent] | @tsv'
+$ twilioapi '/Messages.json?To=+15550020000' | jq -r '.messages[] | [.from, .body, .date_sent] | @tsv'
 +15550010000	Test	Sat, 25 Jun 2016 15:57:40 +0000
 ```
 
