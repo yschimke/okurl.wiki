@@ -1,14 +1,11 @@
 # Twilio
 
 1. Register with Twilio here - https://www.twilio.com/try-twilio
-
 2. Visit [Twilio Console](https://www.twilio.com/console/sms/dashboard) to get your credentials.   
-
-![Twilio Console](images/twilio.png)
-
-Enter these into oksocial `oksocial --authorize twilio`
-
+  ![Twilio Console](images/twilio.png)
+  Enter these into oksocial `oksocial --authorize twilio`
 3. Visit https://www.twilio.com/console/phone-numbers/search to register a number to send SMS from.
+4. Send SMS
 
 ## Aliases
 
