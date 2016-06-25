@@ -94,7 +94,7 @@ See Incoming SMS (full)
 
 ```
 $ ./commands/twilioapi '/Messages.json?PageSize=100' | jq -r '.messages[] | select(.direction == "inbound") | [.from, .body] | @tsv'
-+18625962456	Test
++15550010002	Test
 ```
 
 Full URL Path
