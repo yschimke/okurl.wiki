@@ -4,13 +4,15 @@ Visit [Twilio Console](https://www.twilio.com/console/sms/dashboard) to get your
 
 ![Twilio Console](images/twilio.png)
 
-https://www.twilio.com/docs/api/rest/account
+Visit https://www.twilio.com/user/account/messaging/getting-started to register a number to send SMS from.
 
 ## Aliases
 
 **twilioapi** -> https://api.twilio.com/2010-04-01/{0}
 
 ## API List
+
+https://www.twilio.com/docs/api/rest/account
 
 Authenticate to access a restricted API
 
