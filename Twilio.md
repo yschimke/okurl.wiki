@@ -25,7 +25,7 @@ Twilio Auth Token []:
 See Accounts
 
 ```
-$ ./commands/twilioapi /Accounts.json
+$ ./commands/twilioapi /2010-04-01/Accounts.json
 {
   "first_page_uri": "/2010-04-01/Accounts.json?Page=0&PageSize=50",
   "end": 0,
