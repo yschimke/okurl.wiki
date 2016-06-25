@@ -3,6 +3,7 @@
 ## Aliases
 
 **twitterapi** -> https://api.twitter.com{0}
+**tweetsearch** a OR b -> twitter search for any string
 
 ## Limitations
 
