@@ -4,6 +4,7 @@ A curl like client based on [OkHttp](http://square.github.io/okhttp/) with tight
 
 ## Features
 
+- Bash completion of URLs
 - Login (token generation) support and automatic authentication for
     - [Twitter](Twitter)
     - [Facebook](Facebook)
