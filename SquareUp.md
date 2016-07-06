@@ -17,6 +17,19 @@ SquareUp Application Secret:
 
 `$ oksocial --authorize squareup --token xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx`
 
+# Bash Completion
+
+```
+$ squareapi /v2/location<tab>
+/v2/locations                                                      /v2/locations/{location}/refunds
+/v2/locations/9999999999999/refunds                                /v2/locations/{location}/transactions
+/v2/locations/9999999999999/transactions                           /v2/locations/{location}/transactions/{transaction_id}
+/v2/locations/9999999999999/transactions/{transaction_id}          /v2/locations/{location}/transactions/{transaction_id}/capture
+/v2/locations/9999999999999/transactions/{transaction_id}/capture  /v2/locations/{location}/transactions/{transaction_id}/refund
+/v2/locations/9999999999999/transactions/{transaction_id}/refund   /v2/locations/{location}/transactions/{transaction_id}/void
+/v2/locations/9999999999999/transactions/{transaction_id}/void
+```
+
 # Queries
 
 ```
