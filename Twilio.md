@@ -8,7 +8,7 @@
   ![Twilio Console](images/twilio.png)
   Store credentials `oksocial --authorize twilio`
 4. Visit https://www.twilio.com/console/phone-numbers/search to register a number to send SMS from.
-5. Send SMS `twiliosend -- +15550010001 Hey from Twilio`
+5. Send SMS `twiliosend +15550010001 Hey from Twilio`
 6. Read SMS `twiliolist`
 
 ## Aliases
@@ -50,7 +50,7 @@ $ twilioapi /2010-04-01/Accounts.json
 
 Send SMS (simple)
 
-`twiliosend -- +15550010001 Hey from Twilio`
+`twiliosend +15550010001 Hey from Twilio`
 
 Send SMS (full)
 
