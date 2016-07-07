@@ -31,7 +31,6 @@ My husband never pays me compliments – it upsets me a lot but he won’t chang
 ```
 #!/usr/bin/env okshell
 
-load("classpath:oksocial.js");
 var loc = location();
 
 var a = query('https://api.uber.com/v1/products?latitude=${loc.latitude}&longitude=${loc.longitude}')
