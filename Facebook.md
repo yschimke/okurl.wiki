@@ -4,10 +4,6 @@
 
 **fbapi** -> https://graph.facebook.com{0}
 
-## Limitations
-
-Currently only supports manual token authentication, or using developer credentials.
-
 # Authentication (developer)
 
 Visit https://developers.facebook.com/apps/ and select the app you wish to use. Enter the Id, secret and [scopes](https://developers.facebook.com/docs/facebook-login/permissions) you need.
