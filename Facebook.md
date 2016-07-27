@@ -49,3 +49,9 @@ $ fbapi '/me?fields=id,name,albums.limit(5),posts.limit(5)'
         "id": "99999999999999"
       },
 ```
+
+Show previews of images I've posted
+
+```
+$ fbapi /v2.7/me/photos?fields=images | jq -r '.data[].images[] | select(.height==130) | .source' | xargs oksocial
+```
