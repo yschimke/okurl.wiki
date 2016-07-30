@@ -93,7 +93,7 @@ $ twiliolist
 See Incoming SMS (full)
 
 ```
-$ ./commands/twilioapi '/Messages.json?PageSize=100' | jq -r '.messages[] | select(.direction == "inbound") | [.from, .body] | @tsv'
+$ twilioapi '/Messages.json?PageSize=100' | jq -r '.messages[] | select(.direction == "inbound") | [.from, .body] | @tsv'
 +15550010002	Test
 ```
 
