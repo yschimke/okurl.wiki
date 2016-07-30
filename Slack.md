@@ -23,7 +23,7 @@ Scopes [channels:history,channels:read,channels:write,chat:write:bot,chat:write:
 # Bash Completion
 
 ```
-$ $ slackapi -s test /users.profile.get
+$ slackapi -s test /users.profile.get
 {
   "ok": true,
   "profile": {
