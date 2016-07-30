@@ -61,5 +61,5 @@ $ oksocial https://pbs.twimg.com/media/Cihw0Z0XEAE58rf.jpg
 Open images related to the twitter search term "euros"
 
 ```
-$ ./commands/tweetsearch euros filter:media | jq -r .statuses[].entities.media[].media_url_https? | sort | uniq | xargs oksocial
+$ tweetsearch euros filter:media | jq -r .statuses[].entities.media[].media_url_https? | sort | uniq | xargs oksocial
 ```
