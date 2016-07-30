@@ -53,7 +53,7 @@ a.items.forEach(function(question) {
 Shows recent stories matching your interested tags
 
 ```
-$ ./sorecent
+$ sorecent
 why spark executor has large amounts of 	scala,apache-sp	0	05:02:23	http://stackoverflow.com/questions/38449399/why-spark-executor-has-large-amounts-of-instances-of-akka-dispatch-abstractnodeq
 Facebook API - Sort resutls of /taggable	facebook,facebo	0	05:01:29	http://stackoverflow.com/questions/38449395/facebook-api-sort-resutls-of-taggable-friends-endpoint
 spark streaming append recoder to hdfs，b	scala,hdfs,spar	0	04:37:22	http://stackoverflow.com/questions/38449199/spark-streaming-append-recoder-to-hdfs-but-slower-slower
