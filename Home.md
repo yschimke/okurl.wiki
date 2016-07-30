@@ -5,6 +5,10 @@ A curl like client based on [OkHttp](http://square.github.io/okhttp/) with tight
 ## Features
 
 - Bash completion of URLs
+- Mac OSX Support
+  - Displays images in iTerm2
+  - Opens other media in Preview
+  - Saves oauth tokens in OSX Keychain
 - Login (token generation) support and automatic authentication for
     - [Twitter](Twitter)
     - [Facebook](Facebook)
@@ -18,9 +22,8 @@ A curl like client based on [OkHttp](http://square.github.io/okhttp/) with tight
     - [Twilio](Twilio)
 - [Managing Tokens](Managing-Tokens)
 - [Javascript scripting support](Scripting)
-- [Aliases](Aliases) "./twitterapi /1.1/statuses/user_timeline.json"
+- [Aliases](Aliases) "twitterapi /1.1/statuses/user_timeline.json"
 - HTTP/2 Support
-- Mac OSX Support (opens images automatically)
 - Sharing [Site Secrets](SiteSecrets) (Client Ids etc) 
 
 # Installation
