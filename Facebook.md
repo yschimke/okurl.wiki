@@ -4,10 +4,6 @@
 
 **fbapi** -> https://graph.facebook.com{0}
 
-## Limitations
-
-Currently only supports manual token authentication, or using developer credentials.
-
 # Authentication (developer)
 
 Visit https://developers.facebook.com/apps/ and select the app you wish to use. Enter the Id, secret and [scopes](https://developers.facebook.com/docs/facebook-login/permissions) you need.
@@ -31,7 +27,7 @@ This should launch a web browser and after signing in and approving it should au
 # Queries
 
 ```
-$ fbapi '/me?fields=id,name,albums.limit(5),posts.limit(5)' | jq .
+$ fbapi '/me?fields=id,name,albums.limit(5),posts.limit(5)'
 {
   "id": "99999999999999",
   "name": "Bobby Bonson",
@@ -52,4 +48,10 @@ $ fbapi '/me?fields=id,name,albums.limit(5),posts.limit(5)' | jq .
         "name": "Timeline Photos",
         "id": "99999999999999"
       },
+```
+
+Show previews of images I've posted
+
+```
+$ fbapi /v2.7/me/photos?fields=images | jq -r '.data[].images[] | select(.height==130) | .source' | xargs oksocial
 ```

@@ -4,6 +4,7 @@ A curl like client based on [OkHttp](http://square.github.io/okhttp/) with tight
 
 ## Features
 
+- Bash completion of URLs
 - Login (token generation) support and automatic authentication for
     - [Twitter](Twitter)
     - [Facebook](Facebook)
@@ -14,6 +15,7 @@ A curl like client based on [OkHttp](http://square.github.io/okhttp/) with tight
     - [Github](Github)
     - [4sq](4sq)
     - [Sheetsu](Sheetsu)
+    - [Twilio](Twilio)
 - [Managing Tokens](Managing-Tokens)
 - [Javascript scripting support](Scripting)
 - [Aliases](Aliases) "./twitterapi /1.1/statuses/user_timeline.json"
@@ -26,6 +28,7 @@ A curl like client based on [OkHttp](http://square.github.io/okhttp/) with tight
 ```
 $ brew install yschimke/tap/oksocial
 $ oksocial --authorize twitter
+$ oksocial https://api.twitter.com/1.1/statuses/home_timeline.json
 $ twitterapi /1.1/statuses/home_timeline.json
 ``` 
 
@@ -50,8 +53,9 @@ See [Running](Running) for command options
 $ brew install jq
 $ git clone https://github.com/yschimke/oksocial
 $ cd https://github.com/yschimke/oksocial
-$ ./oksocial --authorize twitter
-$ ./oksocial https://api.twitter.com/1.1/statuses/user_timeline.json
+$ . use_dev.sh
+$ oksocial --authorize twitter
+$ oksocial https://api.twitter.com/1.1/statuses/user_timeline.json
 ```
 
 # Dependencies

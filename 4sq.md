@@ -50,7 +50,6 @@ Shell Script
 ```
 #!/usr/bin/env okshell
 
-load("classpath:oksocial.js");
 var loc = location();
 
 var a = query("https://api.foursquare.com/v2/venues/explore?ll=${loc.latitude},${loc.longitude}&radius=5000&query=${arguments[0]}&openNow=true")
@@ -67,7 +66,7 @@ a.response.groups[0].items.map(function(venue) {
 Output 
 
 ```
-$ 4sqsearch -- 'wine bar'
+$ 4sqsearch 'wine bar'
 Adesso              	5104205700	8.3	0.977 km	4395 Piedmont Ave (at Pleasant Valley Ave),Oakland, CA 94611
 Underwood           	5109956660	8.3	1.66 km	308 41st St (at Broadway),Oakland, CA 94609
 District Oakland    	5102729110	8.4	4.242 km	827 Washington St (at 9th St),Oakland, CA 94607

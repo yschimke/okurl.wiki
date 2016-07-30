@@ -62,8 +62,6 @@ Shell Script
 ```
 #!/usr/bin/env ./okshell
 
-load("classpath:oksocial.js");
-
 var loc = location();
 
 var cost = query("https://api.lyft.com/v1/cost?start_lat=${loc.latitude}&start_lng=${loc.longitude}&end_lat=37.4875929&end_lng=-122.1462192");

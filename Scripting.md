@@ -17,7 +17,6 @@ Additions bindings are exposed
 ```
 $ okshell
 
-jjs> load("classpath:oksocial.js");
 jjs> var ab = query("https://api.twitter.com/1.1/statuses/home_timeline.json");
 jjs> ab.filter(function(tweet) { 
   return tweet.user.screen_name == 'GuardianAus'; 
@@ -32,7 +31,6 @@ My husband never pays me compliments – it upsets me a lot but he won’t chang
 ```
 #!/usr/bin/env okshell
 
-load("classpath:oksocial.js");
 var loc = location();
 
 var a = query('https://api.uber.com/v1/products?latitude=${loc.latitude}&longitude=${loc.longitude}')
