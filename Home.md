@@ -20,10 +20,12 @@ A curl like client based on [OkHttp](http://square.github.io/okhttp/) with tight
     - [4sq](4sq)
     - [Sheetsu](Sheetsu)
     - [Twilio](Twilio)
+    - [Slack](Slack)
 - [Managing Tokens](Managing-Tokens)
 - [Javascript scripting support](Scripting)
 - [Aliases](Aliases) "twitterapi /1.1/statuses/user_timeline.json"
 - HTTP/2 Support
+- Websocket support
 - Sharing [Site Secrets](SiteSecrets) (Client Ids etc) 
 
 # Installation
