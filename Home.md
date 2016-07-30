@@ -53,8 +53,9 @@ See [Running](Running) for command options
 $ brew install jq
 $ git clone https://github.com/yschimke/oksocial
 $ cd https://github.com/yschimke/oksocial
-$ ./oksocial --authorize twitter
-$ ./oksocial https://api.twitter.com/1.1/statuses/user_timeline.json
+$ . use_dev.sh
+$ oksocial --authorize twitter
+$ oksocial https://api.twitter.com/1.1/statuses/user_timeline.json
 ```
 
 # Dependencies
