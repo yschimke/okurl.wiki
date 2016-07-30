@@ -28,6 +28,7 @@ A curl like client based on [OkHttp](http://square.github.io/okhttp/) with tight
 ```
 $ brew install yschimke/tap/oksocial
 $ oksocial --authorize twitter
+$ oksocial https://api.twitter.com/1.1/statuses/home_timeline.json
 $ twitterapi /1.1/statuses/home_timeline.json
 ``` 
 
