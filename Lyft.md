@@ -60,7 +60,7 @@ $ lyftapi '/v1/eta?lat=37.80&lng=-122.45'
 Shell Script
 
 ```
-#!/usr/bin/env ./okshell
+#!/usr/bin/env okshell
 
 var loc = location();
 
