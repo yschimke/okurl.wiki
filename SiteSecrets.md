@@ -3,7 +3,7 @@
 Defaults in `~/.oksocial-secrets.properties` will be used as default prompt values for Authorisation flows.
 
 ```
-$ ./oksocial --authorize squareup
+$ oksocial --authorize squareup
 Authorising SquareUp API
 SquareUp Application Id [xxx-xxxxxxx]: 
 SquareUp Application Secret [**************************************************]: 
