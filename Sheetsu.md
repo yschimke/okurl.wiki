@@ -12,6 +12,16 @@ https://sheetsu.com/docs/beta
 
 Currently only supports a single authenticated Sheetsu API. 
 
+## Bash Completion for full URIs
+
+```
+$ oksocial https://sheetsu.com/apis/v1.0/{SHEET}
+//sheetsu.com/apis/v1.0/{SHEET}                              //sheetsu.com/apis/v1.0/{SHEET}/sheets/{TAB}
+//sheetsu.com/apis/v1.0/{SHEET}/:column/:value               //sheetsu.com/apis/v1.0/{SHEET}/sheets/{TAB}/:column/:value
+//sheetsu.com/apis/v1.0/{SHEET}/_keys                        //sheetsu.com/apis/v1.0/{SHEET}/sheets/{TAB}/_keys
+//sheetsu.com/apis/v1.0/{SHEET}/search                       //sheetsu.com/apis/v1.0/{SHEET}/sheets/{TAB}/search
+```
+
 ## API List
 
 Access public APIs without Authentication
