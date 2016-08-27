@@ -8,11 +8,11 @@
 
 Visit your [apps](https://github.com/settings/developers) page to get the Client Id and Secret
 
-$ oksocial --authorize github
-Authorising Github API
-Github Client Id [555555555555555]:
-Github Client Secret [****************************************]:
-Scopes [user,repo,gist,admin:org]:
+`$ oksocial --authorize github`
+`Authorising Github API`
+`Github Client Id [555555555555555]:`
+`Github Client Secret [****************************************]:`
+`Scopes [user,repo,gist,admin:org]:`
 
 ## API List
 
