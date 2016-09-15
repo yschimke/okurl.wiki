@@ -59,6 +59,28 @@ $ githubql 'query Search($q: String!) {
 }
 ```
 
+Post a mutation
+
+```
+$ githubql 'mutation ExampleMutation {
+  addComment(input: {
+    subjectId: "MDU6SXNzdWUxNTczMzg4ODk=" 
+    body: "test"
+  }) {
+    commentEdge {
+      node {
+        author {
+          name
+        }
+        repository {
+          name
+        }
+      }
+    }
+  }
+}'
+```
+
 ## Aliases
 
 **githubapi** -> https://api.github.com{0}
