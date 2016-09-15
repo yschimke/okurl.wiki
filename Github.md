@@ -11,7 +11,8 @@ $ brew install yschimke/tap/githubql
 $ oksocial --authorize github --token 9999999999999999999999999999999999999999
 ```
 
-Then experiment with queries https://graphql-explorer.githubapp.com/ and then execute from the command line
+Then experiment with queries https://graphql-explorer.githubapp.com/ and then execute from the command line.
+First argument is either an inline query or a file e.g. @myquery.graphql.  The second argument is optional and is used as variables.
 
 ```
 $ githubql '{ viewer { login } }'
