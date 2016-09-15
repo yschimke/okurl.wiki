@@ -17,6 +17,36 @@ $ githubql '{ viewer { login } }'
     }
   }
 }
+
+$ ./commands/githubql 'query Search($q: String!) {
+  search(query: $q, type: USER, first: 2) {
+    edges {
+      node {
+        ... on User {
+          name
+        }
+      }
+    }
+  }
+}' '{"q": "schimke" }'
+{
+  "data": {
+    "search": {
+      "edges": [
+        {
+          "node": {
+            "name": "Yuri Schimke"
+          }
+        },
+        {
+          "node": {
+            "name": "Sascha Schimke"
+          }
+        }
+      ]
+    }
+  }
+}
 ```
 
 ## Aliases
