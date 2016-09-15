@@ -8,8 +8,11 @@ Generate a token with (repo + user) https://github.com/settings/tokens
 ```
 $ brew install yschimke/tap/githubql
 $ oksocial --authorize github --token 9999999999999999999999999999999999999999
+```
 
+```
 $ githubql '{ viewer { login } }'
+
 {
   "data": {
     "viewer": {
@@ -17,8 +20,10 @@ $ githubql '{ viewer { login } }'
     }
   }
 }
+```
 
-$ ./commands/githubql 'query Search($q: String!) {
+```
+$ githubql 'query Search($q: String!) {
   search(query: $q, type: USER, first: 2) {
     edges {
       node {
@@ -29,6 +34,7 @@ $ ./commands/githubql 'query Search($q: String!) {
     }
   }
 }' '{"q": "schimke" }'
+
 {
   "data": {
     "search": {
