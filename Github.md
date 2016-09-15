@@ -2,13 +2,16 @@
 
 ## GraphQL Quick Start
 
-Approve agreement for prerelease https://github.com/prerelease/agreement
-Generate a token with (repo + user) https://github.com/settings/tokens 
+1. Approve agreement for prerelease https://github.com/prerelease/agreement
+2. Generate a token with (repo + user) https://github.com/settings/tokens 
+3. Install githubql and authenticate with the token above 
 
 ```
 $ brew install yschimke/tap/githubql
 $ oksocial --authorize github --token 9999999999999999999999999999999999999999
 ```
+
+4. Experiment with queries https://graphql-explorer.githubapp.com/ and then execute from the command line
 
 ```
 $ githubql '{ viewer { login } }'
