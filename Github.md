@@ -5,6 +5,7 @@
 Approve agreement for prerelease https://github.com/prerelease/agreement
 Generate a token with (repo + user) https://github.com/settings/tokens 
 
+```
 $ brew install yschimke/tap/githubql
 $ oksocial --authorize github --token 9999999999999999999999999999999999999999
 
@@ -16,6 +17,7 @@ $ githubql '{ viewer { login } }'
     }
   }
 }
+```
 
 ## Aliases
 
