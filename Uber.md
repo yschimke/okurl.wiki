@@ -1,5 +1,10 @@
 # Uber
 
+```
+$ brew install yschimke/tap/uberalles
+$ ubereta buckingham palace
+```
+
 ## Aliases
 
 **uberapi** -> https://api.uber.com{0}
