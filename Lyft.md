@@ -1,5 +1,10 @@
 # Lyft
 
+```
+$ brew install yschimke/tap/doyouevenlyft
+$ lyfteta the port authority
+```
+
 ## Aliases
 
 **lyftapi** -> https://api.lyft.com{0}
