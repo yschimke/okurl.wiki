@@ -5,6 +5,8 @@ $ brew install yschimke/tap/uberalles
 $ ubereta buckingham palace
 ```
 
+![Uber ETA](images/ubereta.png)
+
 ## Aliases
 
 **uberapi** -> https://api.uber.com{0}
