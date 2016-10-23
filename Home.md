@@ -25,6 +25,7 @@ A curl like client based on [OkHttp](http://square.github.io/okhttp/) with tight
 - [Managing Tokens](Managing-Tokens)
 - [Javascript scripting support](Scripting)
 - [Aliases](Aliases) "twitterapi /1.1/statuses/user_timeline.json"
+- [Location](Location) support
 - HTTP/2 Support
 - Websocket support
 - Sharing [Site Secrets](SiteSecrets) (Client Ids etc) 
