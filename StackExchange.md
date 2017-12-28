@@ -58,10 +58,11 @@ Shows recent stories matching your interested tags
 
 ```
 $ sorecent
-why spark executor has large amounts of 	scala,apache-sp	0	05:02:23	http://stackoverflow.com/questions/38449399/why-spark-executor-has-large-amounts-of-instances-of-akka-dispatch-abstractnodeq
-Facebook API - Sort resutls of /taggable	facebook,facebo	0	05:01:29	http://stackoverflow.com/questions/38449395/facebook-api-sort-resutls-of-taggable-friends-endpoint
-spark streaming append recoder to hdfs，b	scala,hdfs,spar	0	04:37:22	http://stackoverflow.com/questions/38449199/spark-streaming-append-recoder-to-hdfs-but-slower-slower
-Scala Anorm select 2 values using column	scala,playframe	0	04:35:56	http://stackoverflow.com/questions/38449187/scala-anorm-select-2-values-using-column-resolution
-CALCULUSMATHEMETICS                     	facebook-graph-	0	04:27:30	http://stackoverflow.com/questions/38449115/calculusmathemetics
-Scala Syntax Partial                    	scala          	2	03:24:12	http://stackoverflow.com/questions/38448605/scala-syntax-partial
+           How to use and print metrics in Finatra logback, metrics,     0 28/12/2017 https://stackoverflow.com/questions/48002554
+Are there better ways to output text with twitter  python, python-3.x    0 28/12/2017 https://stackoverflow.com/questions/48002442
+Using Retrofit + OkHttp + Gson the api returns htm android, kotlin, r    1 28/12/2017 https://stackoverflow.com/questions/48002223
+Update / Add Key Hashes of an android app to Faceb android, facebook,    0 28/12/2017 https://stackoverflow.com/questions/48002077
+    Invoking a common method on multiple receivers kotlin                0 28/12/2017 https://stackoverflow.com/questions/48001680
+Graphcool-framework cli on local: &quot;Unknown fl reactjs, graphql,     0 28/12/2017 https://stackoverflow.com/questions/48001666
+Can&#39;t update the Fragments in FragmentPagerAda android, android-f    1 28/12/2017 https://stackoverflow.com/questions/48001611
 ```
