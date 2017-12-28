@@ -43,7 +43,10 @@ $ oksocial https://pbs.twimg.com/media/Cihw0Z0XEAE58rf.jpg
 Open images related to the twitter search term "euros"
 
 ```
-$ tweetsearch euros filter:media
+$ ./commands/tweetsearch boris johnson
+scotlandbest RT @angelneptustar: Now @Theresa_May has lost her guardians Hill &amp; Timothy, who decided everything for her, have Remainer civil servants #H…
+scrapegroat Feels like it's been a little while since Boris Johnson has grossly humiliated himself and his country. Sweepstake on the date of his next hilarious* blunder*?
+angelneptustar Now @Theresa_May has lost her guardians Hill &amp; Timothy, who decided everything for her, have Remainer civil servants #Heywood &amp; Robbins taken over?  #May needs to B told what to say....says @ShippersUnbound in FALLOUT. @Borisjohnson #boris johnson #borisjohnson #Brexit https://t.co/Vof7qqfXPe
 ```
 
 ```
