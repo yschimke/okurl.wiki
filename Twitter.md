@@ -6,13 +6,7 @@
 
 **tweetsearch** a OR b -> twitter search for any string
 
-## Limitations
-
-Currently only supports manual token authentication or PIN Authentication
-
 # Authentication (OkSocial App)
-
-This will launch a web browser and ask you to approve access for OkSocial.
 
 ```
 $ oksocial --authorize twitter
@@ -20,8 +14,6 @@ Authorising Twitter API
 Consumer Key [O2h47Hy8FNsz956UNmXJpXJNW]:
 Consumer Secret [**************************************************]:
 ```
-
-This mechanism relies on having http://localhost:3000/callback as an approved callback, or not locking the callback.  However a callback url must be entered into the Twitter app page in either case.
 
 # Authentication (PIN - OOB)
 
@@ -35,10 +27,6 @@ Enter PIN:
 ```
 
 ![Twitter PIN](images/twitterpin.png)
-
-## Authentication (other apps)
-
-`$ oksocial --authorize twitter --token screenname,consumerKey,consumerSecret,token,secret`
 
 ## Queries
 
@@ -61,6 +49,5 @@ $ oksocial https://pbs.twimg.com/media/Cihw0Z0XEAE58rf.jpg
 Open images related to the twitter search term "euros"
 
 ```
-$ brew install yschimke/tap/twools
 $ tweetsearch euros filter:media
 ```
