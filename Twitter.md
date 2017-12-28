@@ -1,12 +1,6 @@
 # Twitter
 
-## Aliases
-
-**twitterapi** -> https://api.twitter.com{0}
-
-**tweetsearch** a OR b -> twitter search for any string
-
-# Authentication (OkSocial App)
+## Authentication (OkSocial App)
 
 ```
 $ oksocial --authorize twitter
@@ -40,7 +34,7 @@ $ oksocial 'https://api.twitter.com/1.1/statuses/user_timeline.json?screen_name=
     "text": "Thank you Georgia! See you soon!\n#Trump2016 https://t.co/8yFd6qA4rD",
 ```
 
-Images will be opened in Preview.app
+Images will be opened in Preview.app or inline in iTerm
 
 ```
 $ oksocial https://pbs.twimg.com/media/Cihw0Z0XEAE58rf.jpg
@@ -50,4 +44,28 @@ Open images related to the twitter search term "euros"
 
 ```
 $ tweetsearch euros filter:media
+```
+
+```
+#!/usr/bin/env okscript
+
+import com.baulsupp.oksocial.kotlin.*
+import com.baulsupp.oksocial.services.twitter.model.*
+import kotlinx.coroutines.experimental.runBlocking
+import java.net.URLEncoder
+
+runBlocking {
+    var argumentString = arguments.joinToString("+") { URLEncoder.encode(it, "UTF-8") };
+
+    val a = client.query<SearchResults>("https://api.twitter.com/1.1/search/tweets.json?tweet_mode=extended&q=" + argumentString)
+
+    a.statuses.forEach { tweet ->
+      println("%s %s".format(tweet.user.screen_name, tweet.full_text))
+
+      tweet.entities?.media?.firstOrNull()?.media_url_https?.let {
+        show(it + ":thumb")
+        println()
+      }
+    }
+}
 ```
