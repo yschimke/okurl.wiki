@@ -1,32 +1,17 @@
 # Uber
 
+https://github.com/yschimke/oksocial/blob/master/commands/uberprices
+
 ```
-$ brew install yschimke/tap/uberalles
-$ ubereta buckingham palace
+$ uberprices buckingham palace
 ```
 
 ![Uber ETA](images/ubereta.png)
 
-## Aliases
-
-**uberapi** -> https://api.uber.com{0}
-
-## Limitations
-
-Currently only supports manual token authentication, so authenticating with the server token will give limited access.
-
-# Authentication
-
-Either use an existing granted token, or visit the [Developer Dashboard](https://developer.uber.com/dashboard) and select an app.
-
-![Uber Server Token](images/uberservertoken.png)
-
-`$ oksocial --authorize uber --token xxxxxxxxxx_xxxxxxxxxxxxxxxxxxxxxxxxxxxxx`
-
 # Queries
 
 ```
-$ uberapi '/v1/products?latitude=37.8&longitude=-122.2' | jq .
+$ oksocial 'https://api.uber.com/v1/products?latitude=37.8&longitude=-122.2' | jq .
 {
   "products": [
     {
