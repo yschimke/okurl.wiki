@@ -81,26 +81,10 @@ $ githubql 'mutation ExampleMutation {
 }'
 ```
 
-## Aliases
-
-**githubapi** -> https://api.github.com{0}
-
-## Authentication (mostly optional)
-
-Visit your [apps](https://github.com/settings/developers) page to get the Client Id and Secret
-
-```
-$ oksocial --authorize github
-Authorising Github API
-Github Client Id [555555555555555]:
-Github Client Secret [****************************************]:
-Scopes [user,repo,gist,admin:org]:
-```
-
 ## API List
 
 ```
-$ githubapi /
+$ oksocial https://api.github.com
 {
   "current_user_url": "https://api.github.com/user",
   "current_user_authorizations_html_url": "https://github.com/settings/connections/applications{/client_id}",
@@ -138,7 +122,7 @@ $ githubapi /
 ## Queries
 
 ```
-$ githubapi /repos/yschimke/oksocial/issues | jq .[].title
+$ oksocial https://api.github.com/repos/yschimke/oksocial/issues | jq .[].title
 "call jq by default and add a raw mode"
 "check running on linux"
 ```
