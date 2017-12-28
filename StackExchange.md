@@ -6,14 +6,10 @@ Most APIs don't require authentication e.g. reading questions.
 
 https://api.stackexchange.com/docs
 
-## Aliases
-
-stackexchangeapi -> https://api.stackexchange.com{0}
-
 ## Examples
 
 ```
-$ stackexchangeapi '/2.2/questions?order=desc&sort=activity&tagged=okhttp&site=stackoverflow&pagesize=3' | jq .items[].title
+$ oksocial 'https://api.stackexchange.com/2.2/questions?order=desc&sort=activity&tagged=okhttp&site=stackoverflow&pagesize=3' | jq .items[].title
 "Handling third party logins with okhttp&#39;s Authenticator interface"
 "NodeMCU server bad response, when sending GET request from Android app"
 "How to properly parse JSON Array in Android"
@@ -22,6 +18,8 @@ $ stackexchangeapi '/2.2/questions?order=desc&sort=activity&tagged=okhttp&site=s
 # Authentication
 
 Either use an existing granted token, or visit [stackapps](https://stackapps.com/apps/oauth) and register an app.
+
+oksocial --authorize stackexchange
 
 ```
 Authorising StackExchange API
@@ -32,22 +30,28 @@ Scopes: read_inbox,no_expiry,write_access,private_info
 
 # Scripted Example
 
+https://github.com/yschimke/oksocial/blob/master/commands/sorecent
+
 ```
-$ cat sorecent
-#!/usr/bin/env okshell
+#!/usr/bin/env okscript
 
-var a = query("https://api.stackexchange.com/2.2/questions/unanswered/my-tags?order=desc&sort=creation&site=stackoverflow");
+import com.baulsupp.oksocial.kotlin.*
+import kotlinx.coroutines.experimental.runBlocking
 
-var pad = function(s, l) {
-   s += "                                         ".substring(0, Math.max(0, l - s.length()));
-   s = s.substring(0, Math.min(l, s.length));
-   return s;
+data class Question(val tags: List<String>, val title: String, val answer_count: Int, val link: String, val creation_date: Long)
+
+data class Questions(val items: List<Question>, val has_more: Boolean, val quota_max: Int, val quota_remaining: Int)
+
+var questions = runBlocking {
+  client.query<Questions>("https://api.stackexchange.com/2.2/questions/unanswered/my-tags?order=desc&sort=creation&site=stackoverflow");
 }
 
-a.items.forEach(function(question) {
-   var title = question.title;
-   print("${pad(title, 40)}\t${pad(question.tags.join(','),15)}\t${question.answer_count}\t${new Date(question.creation_date * 1000).toLocaleTimeString()}\t${question.link}");
-});
+val titleWidth = Math.max(50, terminalWidth - 80);
+for (q in questions.items) {
+  val time = epochSecondsToDate(q.creation_date)
+  val url = q.link.replace("(.*)/.*".toRegex(), "$1");
+  println("%${titleWidth}.${titleWidth}s %-18.18s %4.4s %-10s %s".format(q.title, q.tags.joinToString(), q.answer_count, time, url));
+}
 ```
 
 Shows recent stories matching your interested tags
