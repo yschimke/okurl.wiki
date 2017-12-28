@@ -44,9 +44,9 @@ Open images related to the twitter search term "euros"
 
 ```
 $ ./commands/tweetsearch boris johnson
-scotlandbest RT @angelneptustar: Now @Theresa_May has lost her guardians Hill &amp; Timothy, who decided everything for her, have Remainer civil servants #H…
-scrapegroat Feels like it's been a little while since Boris Johnson has grossly humiliated himself and his country. Sweepstake on the date of his next hilarious* blunder*?
-angelneptustar Now @Theresa_May has lost her guardians Hill &amp; Timothy, who decided everything for her, have Remainer civil servants #Heywood &amp; Robbins taken over?  #May needs to B told what to say....says @ShippersUnbound in FALLOUT. @Borisjohnson #boris johnson #borisjohnson #Brexit https://t.co/Vof7qqfXPe
+scotlandbest        : RT @angelneptustar: Now @Theresa_May has lost her guardians Hill &amp; Timothy, who decided everything for her, have Remainer civil servants #H…
+scrapegroat         : Feels like it's been a little while since Boris Johnson has grossly humiliated himself and his country. Sweepstake on the date of his next hilarious* blunder*?
+angelneptustar      : Now @Theresa_May has lost her guardians Hill &amp; Timothy, who decided everything for her, have Remainer civil servants #Heywood &amp; Robbins taken over?  #May needs to B told what to say....says @ShippersUnbound in FALLOUT. @Borisjohnson #boris johnson #borisjohnson #Brexit https://t.co/Vof7qqfXPe
 ```
 
 ```
@@ -63,7 +63,7 @@ runBlocking {
     val a = client.query<SearchResults>("https://api.twitter.com/1.1/search/tweets.json?tweet_mode=extended&q=" + argumentString)
 
     a.statuses.forEach { tweet ->
-      println("%s %s".format(tweet.user.screen_name, tweet.full_text))
+      println("%-20s: %s".format(tweet.user.screen_name, tweet.full_text))
 
       tweet.entities?.media?.firstOrNull()?.media_url_https?.let {
         show(it + ":thumb")
