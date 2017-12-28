@@ -38,6 +38,8 @@ $ slackapi -s test /users.profile.get
 
 Requires scopes: client,rtm:stream
 
+https://github.com/yschimke/oksocial/blob/master/commands/slackrtm
+
 ```
 #!/usr/bin/env okscript
 
