@@ -50,12 +50,12 @@ Sheetsu API Password []:
 Posting a new row to your API
 
 ```
-$ sheetsuapi 8b82ef7ce3b8 | jq -r '.[] | [.Name, .Age] | @tsv'
+$ oksocial https://sheetsu.com/apis/v1.0/8b82ef7ce3b8 | jq -r '.[] | [.Name, .Age] | @tsv'
 Jim	25
 Todd	32
 Yuri	102
 
-$ sheetsuapi 8b82ef7ce3b8/_keys
+$ oksocial https://sheetsu.com/apis/v1.0/8b82ef7ce3b8/_keys
 [
   "Name",
   "Age",
@@ -63,13 +63,13 @@ $ sheetsuapi 8b82ef7ce3b8/_keys
   "older"
 ]
 
-$ sheetsuapi -X POST -d '{ "Name": "Yuri3", "Age": "102" }' 8b82ef7ce3b8
+$ oksocial https://sheetsu.com/apis/v1.0/8b82ef7ce3b8 -X POST -d '{ "Name": "Yuri3", "Age": "102" }'
 {
   "Name": "Yuri3",
   "Age": "102"
 }
 
-$ sheetsuapi 8b82ef7ce3b8 | jq -r '.[] | [.Name, .Age] | @tsv'
+$ oksocial https://sheetsu.com/apis/v1.0/8b82ef7ce3b8 | jq -r '.[] | [.Name, .Age] | @tsv'
 Jim	25
 Todd	32
 Yuri	102
@@ -79,7 +79,7 @@ Yuri3	102
 Download from one API and upload in bulk
 
 ```
-$ tweetsearch schimke | jq '{rows: [.statuses[] | {"Text": .text, "User": .user.name}] }' | sheetsuapi -d @- 8b82ef7ce3b8
+$ tweetsearch schimke | jq '{rows: [.statuses[] | {"Text": .text, "User": .user.name}] }' | oksocial https://sheetsu.com/apis/v1.0/8b82ef7ce3b8 -d @-
 [
   {
     "Text": "MIDWINTER BY CHAD SCHIMKE https://t.co/J0ggTs0cBb",
@@ -87,10 +87,4 @@ $ tweetsearch schimke | jq '{rows: [.statuses[] | {"Text": .text, "User": .user.
   },
   {
     "Text": "Já ouviu ‘Satori LIVE- Día de Muertos, Oaxaca Mexico’ de satorimusica na #SoundCloud? #np https://t.co/nxWg71l5hg",
-```
-
-Full URL Path
-
-```
-$ oksocial https://sheetsu.com/apis/v1.0/8b82ef7ce3b8
 ```
