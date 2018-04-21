@@ -2,6 +2,26 @@
 
 A curl like client based on [OkHttp](http://square.github.io/okhttp/) with tight integration for Mac OSX
 
+```
+$ uberprices buckingham palace
+```
+
+![Uber ETA](images/ubereta.png)
+
+```
+  show(staticMap(loc, dest, route?.routes?.firstOrNull()?.geometry))
+
+  val prices = query<UberPriceEstimates>("https://api.uber.com/v1.2/estimates/price?start_latitude=${loc.latitude}&start_longitude=${loc.longitude}&end_latitude=${dest.latitude}&end_longitude=${dest.longitude}")
+  val times = query<UberTimeEstimates>("https://api.uber.com/v1.2/estimates/time?start_latitude=${loc.latitude}&start_longitude=${loc.longitude}&end_latitude=${dest.latitude}&end_longitude=${dest.longitude}")
+
+  for (price in prices.prices) {
+    val time = times.times.find { it.productId == price.productId }
+
+    val timeEstimate = time?.estimate?.let { "${it / 60} min" } ?: "Unknown"
+    println(price.localizedDisplayName.padEnd(15) + "\t" + timeEstimate.padEnd(15) + "\t" + price.estimate);
+  }
+```
+
 ## Features
 
 - Bash completion of URLs
