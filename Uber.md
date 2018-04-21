@@ -6,7 +6,7 @@ https://github.com/yschimke/oksocial/blob/master/commands/uberprices
 $ uberprices buckingham palace
 ```
 
-![Uber ETA](images/ubereta.png | width=100)
+![Uber ETA](images/ubereta.png)
 
 ```
   show(staticMap(loc, dest, route?.routes?.firstOrNull()?.geometry))
