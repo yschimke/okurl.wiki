@@ -8,7 +8,7 @@
 
 ```
 $ brew install yschimke/tap/githubql
-$ oksocial --authorize github --token 9999999999999999999999999999999999999999
+$ okurl --authorize github --token 9999999999999999999999999999999999999999
 ```
 
 Then experiment with queries https://graphql-explorer.githubapp.com/ and then execute from the command line.
@@ -84,7 +84,7 @@ $ githubql 'mutation ExampleMutation {
 ## API List
 
 ```
-$ oksocial https://api.github.com
+$ okurl https://api.github.com
 {
   "current_user_url": "https://api.github.com/user",
   "current_user_authorizations_html_url": "https://github.com/settings/connections/applications{/client_id}",
@@ -122,7 +122,7 @@ $ oksocial https://api.github.com
 ## Queries
 
 ```
-$ oksocial https://api.github.com/repos/yschimke/oksocial/issues | jq .[].title
+$ okurl https://api.github.com/repos/yschimke/okurl/issues | jq .[].title
 "call jq by default and add a raw mode"
 "check running on linux"
 ```

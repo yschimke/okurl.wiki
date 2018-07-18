@@ -53,9 +53,9 @@ $ uberprices buckingham palace
 # Installation
 
 ```
-$ brew install yschimke/tap/oksocial
-$ oksocial --authorize twitter
-$ oksocial https://api.twitter.com/1.1/statuses/home_timeline.json
+$ brew install yschimke/tap/okurl
+$ okurl --authorize twitter
+$ okurl https://api.twitter.com/1.1/statuses/home_timeline.json
 $ twitterapi /1.1/statuses/home_timeline.json
 ``` 
 
@@ -78,11 +78,11 @@ See [Running](Running) for command options
 
 ```
 $ brew install jq
-$ git clone https://github.com/yschimke/oksocial
-$ cd https://github.com/yschimke/oksocial
+$ git clone https://github.com/yschimke/okurl
+$ cd https://github.com/yschimke/okurl
 $ . use_dev.sh
-$ oksocial --authorize twitter
-$ oksocial https://api.twitter.com/1.1/statuses/user_timeline.json
+$ okurl --authorize twitter
+$ okurl https://api.twitter.com/1.1/statuses/user_timeline.json
 ```
 
 # Dependencies

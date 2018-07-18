@@ -2,7 +2,7 @@
 
 ## Existing 
 
-OkSocial support defining short aliases, and comes with some by default e.g.
+OkUrl support defining short aliases, and comes with some by default e.g.
 
 - fbgraph -> https://graph.facebook.com{0}
 - twitterapi -> https://api.twitter.com{0}

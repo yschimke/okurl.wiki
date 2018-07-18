@@ -1,6 +1,6 @@
 # Uber
 
-https://github.com/yschimke/oksocial/blob/master/commands/uberprices
+https://github.com/yschimke/okurl/blob/master/commands/uberprices
 
 ```
 $ uberprices buckingham palace
@@ -25,7 +25,7 @@ $ uberprices buckingham palace
 # Queries
 
 ```
-$ oksocial 'https://api.uber.com/v1/products?latitude=37.8&longitude=-122.2' | jq .
+$ okurl 'https://api.uber.com/v1/products?latitude=37.8&longitude=-122.2' | jq .
 {
   "products": [
     {

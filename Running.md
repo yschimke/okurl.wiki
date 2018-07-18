@@ -1,10 +1,10 @@
 ```
-$ oksocial -h
+$ okurl -h
 NAME
-        oksocial - A curl for social apis.
+        okurl - A curl for social apis.
 
 SYNOPSIS
-        oksocial [...options...] [<urls>...]
+        okurl [...options...] [<urls>...]
 
 OPTIONS
         -A <userAgent>, --user-agent <userAgent>

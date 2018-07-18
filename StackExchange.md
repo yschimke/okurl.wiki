@@ -9,7 +9,7 @@ https://api.stackexchange.com/docs
 ## Examples
 
 ```
-$ oksocial 'https://api.stackexchange.com/2.2/questions?order=desc&sort=activity&tagged=okhttp&site=stackoverflow&pagesize=3' | jq .items[].title
+$ okurl 'https://api.stackexchange.com/2.2/questions?order=desc&sort=activity&tagged=okhttp&site=stackoverflow&pagesize=3' | jq .items[].title
 "Handling third party logins with okhttp&#39;s Authenticator interface"
 "NodeMCU server bad response, when sending GET request from Android app"
 "How to properly parse JSON Array in Android"
@@ -19,7 +19,7 @@ $ oksocial 'https://api.stackexchange.com/2.2/questions?order=desc&sort=activity
 
 Either use an existing granted token, or visit [stackapps](https://stackapps.com/apps/oauth) and register an app.
 
-oksocial --authorize stackexchange
+okurl --authorize stackexchange
 
 ```
 Authorising StackExchange API
@@ -30,12 +30,12 @@ Scopes: read_inbox,no_expiry,write_access,private_info
 
 # Scripted Example
 
-https://github.com/yschimke/oksocial/blob/master/commands/sorecent
+https://github.com/yschimke/okurl/blob/master/commands/sorecent
 
 ```
 #!/usr/bin/env okscript
 
-import com.baulsupp.oksocial.kotlin.*
+import com.baulsupp.okurl.kotlin.*
 import kotlinx.coroutines.experimental.runBlocking
 
 data class Question(val tags: List<String>, val title: String, val answer_count: Int, val link: String, val creation_date: Long)

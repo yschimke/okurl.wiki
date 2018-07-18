@@ -1,6 +1,6 @@
 # Location Support
 
-OkSocial uses CoreLocationCLI on OSX to get the location.  Use this for writing scripts based around your current location.
+OkUrl uses CoreLocationCLI on OSX to get the location.  Use this for writing scripts based around your current location.
 
 ## CoreLocation
 
@@ -18,7 +18,7 @@ jjs> a.longitude
 ## Manual Overides
 
 ```
-$ cat ~/.oksocial-location.json
+$ cat ~/.okurl-location.json
 {
   "latitude": 51.501364,
   "longitude": -0.144084

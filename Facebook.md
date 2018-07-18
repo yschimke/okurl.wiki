@@ -11,7 +11,7 @@ Visit https://developers.facebook.com/apps/ and select the app you wish to use. 
 ![Facebook Developer App Secrets](images/facebooksecrets.png)
 
 ```
-$ oksocial --authorize facebook
+$ okurl --authorize facebook
 Authorising Facebook API
 Facebook Client Id: 999999999999
 Facebook Client Secret: 
@@ -22,7 +22,7 @@ This should launch a web browser and after signing in and approving it should au
 
 # Authentication (manual)
 
-`$ oksocial --authorize facebook --token xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx`
+`$ okurl --authorize facebook --token xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx`
 
 # Queries
 
@@ -53,5 +53,5 @@ $ fbapi '/me?fields=id,name,albums.limit(5),posts.limit(5)'
 Show previews of images I've posted
 
 ```
-$ fbapi /v2.7/me/photos?fields=images | jq -r '.data[].images[] | select(.height==130) | .source' | xargs oksocial
+$ fbapi /v2.7/me/photos?fields=images | jq -r '.data[].images[] | select(.height==130) | .source' | xargs okurl
 ```

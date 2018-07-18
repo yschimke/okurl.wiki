@@ -5,18 +5,18 @@
 Either use an existing granted token, or visit [Square Connect](https://connect.squareup.com/apps) and select an app. The Personal Access Token can be used to skip the authorisation flow.  Otherwise enter the Application ID and Secret.
 
 ```
-$ oksocial --authorize squareup
+$ okurl --authorize squareup
 Authorising SquareUp API
 SquareUp Application Id [sqxxxx-XXXXXXXXXXXX]: 
 SquareUp Application Secret: 
 ```
 
-`$ oksocial --authorize squareup --token xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx`
+`$ okurl --authorize squareup --token xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx`
 
 # Bash Completion
 
 ```
-$ oksocial https://connect.squareup.com/v2/locations<tab>
+$ okurl https://connect.squareup.com/v2/locations<tab>
 //connect.squareup.com/v2/locations
 //connect.squareup.com/v2/locations/9999999999999/refunds
 //connect.squareup.com/v2/locations/9999999999999/transactions

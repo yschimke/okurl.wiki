@@ -15,7 +15,7 @@ Currently only supports a single authenticated Sheetsu API.
 ## Bash Completion for full URIs
 
 ```
-$ oksocial https://sheetsu.com/apis/v1.0/{SHEET}
+$ okurl https://sheetsu.com/apis/v1.0/{SHEET}
 //sheetsu.com/apis/v1.0/{SHEET}                              //sheetsu.com/apis/v1.0/{SHEET}/sheets/{TAB}
 //sheetsu.com/apis/v1.0/{SHEET}/:column/:value               //sheetsu.com/apis/v1.0/{SHEET}/sheets/{TAB}/:column/:value
 //sheetsu.com/apis/v1.0/{SHEET}/_keys                        //sheetsu.com/apis/v1.0/{SHEET}/sheets/{TAB}/_keys
@@ -42,7 +42,7 @@ $ sheetsuapi 020b2c0f
 Authenticate to access a restricted API
 
 ```
-$ oksocial --authorize sheetsu
+$ okurl --authorize sheetsu
 Sheetsu API Key []: xxxxxxxx
 Sheetsu API Password []:
 ```
@@ -50,12 +50,12 @@ Sheetsu API Password []:
 Posting a new row to your API
 
 ```
-$ oksocial https://sheetsu.com/apis/v1.0/8b82ef7ce3b8 | jq -r '.[] | [.Name, .Age] | @tsv'
+$ okurl https://sheetsu.com/apis/v1.0/8b82ef7ce3b8 | jq -r '.[] | [.Name, .Age] | @tsv'
 Jim	25
 Todd	32
 Yuri	102
 
-$ oksocial https://sheetsu.com/apis/v1.0/8b82ef7ce3b8/_keys
+$ okurl https://sheetsu.com/apis/v1.0/8b82ef7ce3b8/_keys
 [
   "Name",
   "Age",
@@ -63,13 +63,13 @@ $ oksocial https://sheetsu.com/apis/v1.0/8b82ef7ce3b8/_keys
   "older"
 ]
 
-$ oksocial https://sheetsu.com/apis/v1.0/8b82ef7ce3b8 -X POST -d '{ "Name": "Yuri3", "Age": "102" }'
+$ okurl https://sheetsu.com/apis/v1.0/8b82ef7ce3b8 -X POST -d '{ "Name": "Yuri3", "Age": "102" }'
 {
   "Name": "Yuri3",
   "Age": "102"
 }
 
-$ oksocial https://sheetsu.com/apis/v1.0/8b82ef7ce3b8 | jq -r '.[] | [.Name, .Age] | @tsv'
+$ okurl https://sheetsu.com/apis/v1.0/8b82ef7ce3b8 | jq -r '.[] | [.Name, .Age] | @tsv'
 Jim	25
 Todd	32
 Yuri	102
@@ -79,7 +79,7 @@ Yuri3	102
 Download from one API and upload in bulk
 
 ```
-$ tweetsearch schimke | jq '{rows: [.statuses[] | {"Text": .text, "User": .user.name}] }' | oksocial https://sheetsu.com/apis/v1.0/8b82ef7ce3b8 -d @-
+$ tweetsearch schimke | jq '{rows: [.statuses[] | {"Text": .text, "User": .user.name}] }' | okurl https://sheetsu.com/apis/v1.0/8b82ef7ce3b8 -d @-
 [
   {
     "Text": "MIDWINTER BY CHAD SCHIMKE https://t.co/J0ggTs0cBb",

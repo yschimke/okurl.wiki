@@ -1,9 +1,9 @@
 # Twitter
 
-## Authentication (OkSocial App)
+## Authentication (OkUrl App)
 
 ```
-$ oksocial --authorize twitter
+$ okurl --authorize twitter
 Authorising Twitter API
 Consumer Key [O2h47Hy8FNsz956UNmXJpXJNW]:
 Consumer Secret [**************************************************]:
@@ -11,10 +11,10 @@ Consumer Secret [**************************************************]:
 
 # Authentication (PIN - OOB)
 
-This will launch a web browser and ask you to approve access for OkSocial or another client, then give you a pin to enter.
+This will launch a web browser and ask you to approve access for OkUrl or another client, then give you a pin to enter.
 
 ```
-$ oksocial --authorize twitter --pin
+$ okurl --authorize twitter --pin
 Authorising Twitter API
 Authorise by entering the PIN through a web browser
 Enter PIN: 
@@ -25,7 +25,7 @@ Enter PIN:
 ## Queries
 
 ```
-$ oksocial 'https://api.twitter.com/1.1/statuses/user_timeline.json?screen_name=realDonaldTrump' | jq .
+$ okurl 'https://api.twitter.com/1.1/statuses/user_timeline.json?screen_name=realDonaldTrump' | jq .
 [
   {
     "created_at": "Sun May 15 21:26:39 +0000 2016",
@@ -37,7 +37,7 @@ $ oksocial 'https://api.twitter.com/1.1/statuses/user_timeline.json?screen_name=
 Images will be opened in Preview.app or inline in iTerm
 
 ```
-$ oksocial https://pbs.twimg.com/media/Cihw0Z0XEAE58rf.jpg
+$ okurl https://pbs.twimg.com/media/Cihw0Z0XEAE58rf.jpg
 ```
 
 Open images related to the twitter search term "euros"
@@ -52,8 +52,8 @@ angelneptustar      : Now @Theresa_May has lost her guardians Hill &amp; Timothy
 ```
 #!/usr/bin/env okscript
 
-import com.baulsupp.oksocial.kotlin.*
-import com.baulsupp.oksocial.services.twitter.model.*
+import com.baulsupp.okurl.kotlin.*
+import com.baulsupp.okurl.services.twitter.model.*
 import kotlinx.coroutines.experimental.runBlocking
 import java.net.URLEncoder
 

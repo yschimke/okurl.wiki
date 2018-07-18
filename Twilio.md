@@ -2,11 +2,11 @@
 
 ## Quick Start
 
-1. `brew install yschimke/tap/oksocial`
+1. `brew install yschimke/tap/okurl`
 2. Register with Twilio here - https://www.twilio.com/try-twilio
 3. Visit [Twilio Console](https://www.twilio.com/console/sms/dashboard) to get your credentials.   
   ![Twilio Console](images/twilio.png)
-  Store credentials `oksocial --authorize twilio`
+  Store credentials `okurl --authorize twilio`
 4. Visit https://www.twilio.com/console/phone-numbers/search to register a number to send SMS from.
 5. Send SMS `twiliosend +15550010001 Hey from Twilio`
 6. Read SMS `twiliolist`
@@ -27,7 +27,7 @@ https://www.twilio.com/user/account/messaging/dev-tools/api-explorer/message-cre
 Authenticate to access your account
 
 ```
-$ oksocial --authorize twilio
+$ okurl --authorize twilio
 Twilio Account SID []: xxxxxxxxxxxxx
 Twilio Auth Token []:
 ```
@@ -100,5 +100,5 @@ $ twilioapi '/Messages.json?PageSize=100' | jq -r '.messages[] | select(.directi
 Full URL Path
 
 ```
-$ oksocial https://api.twilio.com/2010-04-01/Accounts.json
+$ okurl https://api.twilio.com/2010-04-01/Accounts.json
 ```

@@ -11,14 +11,14 @@ Visit [Your Apps](https://api.slack.com/apps) and select an app. Ensure you conf
 Otherwise a [Test Token](https://api.slack.com/docs/oauth-test-tokens) can be used to skip the auth flow.  
 
 ```
-$ oksocial -s test --authorize slack
+$ okurl -s test --authorize slack
 Authorising Slack API
 Slack Client Id [999999.99999999]:
 Slack Client Secret [********************************]:
 Scopes [channels:history,channels:read,channels:write,chat:write:bot,chat:write:user,dnd:read,dnd:write,emoji:read,files:read,files:write:user,groups:history,groups:read,groups:write,im:history,im:read,im:write,mpim:history,mpim:read,mpim:write,pins:read,pins:write,reactions:read,reactions:write,reminders:read,reminders:write,search:read,stars:read,stars:write,team:read,usergroups:read,usergroups:write,users.profile:read,users.profile:write,users:read,users:write]:
 ```
 
-`$ oksocial --authorize slack --token xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx`
+`$ okurl --authorize slack --token xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx`
 
 # Bash Completion
 
@@ -38,19 +38,19 @@ $ slackapi -s test /users.profile.get
 
 Requires scopes: client,rtm:stream
 
-https://github.com/yschimke/oksocial/blob/master/commands/slackrtm
+https://github.com/yschimke/okurl/blob/master/commands/slackrtm
 
 ```
 #!/usr/bin/env okscript
 
-import com.baulsupp.oksocial.kotlin.client
-import com.baulsupp.oksocial.kotlin.okshell
-import com.baulsupp.oksocial.kotlin.query
-import com.baulsupp.oksocial.kotlin.newWebSocket
-import com.baulsupp.oksocial.ws.WebSocketPrinter
+import com.baulsupp.okurl.kotlin.client
+import com.baulsupp.okurl.kotlin.okshell
+import com.baulsupp.okurl.kotlin.query
+import com.baulsupp.okurl.kotlin.newWebSocket
+import com.baulsupp.okurl.ws.WebSocketPrinter
 import java.util.concurrent.TimeUnit
 import kotlinx.coroutines.experimental.runBlocking
-import com.baulsupp.oksocial.services.slack.RtmConnect
+import com.baulsupp.okurl.services.slack.RtmConnect
 
 val wsClient = client.newBuilder().readTimeout(0, TimeUnit.MINUTES).build();
 
@@ -63,7 +63,7 @@ printer.waitForExit()
 ```
 
 ```
-$ oksocial --authorize slack
+$ okurl --authorize slack
 Authorising Slack API
 Slack Client Id [999999.99999999]:
 Slack Client Secret [********************************]:
